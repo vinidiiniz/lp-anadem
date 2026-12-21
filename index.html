@@ -395,6 +395,33 @@ footer a{color:rgba(255,255,255,.75)}
 
 @media (max-width:720px){ .gauge{width:190px} .sim-head .t{font-size:12px;gap:8px}.sim-head .live{font-size:11px;gap:6px}.mini{width:44px} }
 .sim-head .t,.sim-head .live{white-space:nowrap}
+.nav .btn{white-space:nowrap}
+.hero-note{margin:18px 0 0;font-size:12.5px;color:rgba(255,255,255,.45)}
+.crisis.c6{grid-template-columns:repeat(3,1fr)}
+.steps.s4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1080px){.steps.s4,.crisis.c6{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.crisis.c6,.steps.s4{grid-template-columns:1fr}}
+.swipe-hint{display:none;font-size:12.5px;color:#4E5E56;margin:10px 0 0}
+.src{color:#4E5E56}
+@media (max-width:720px){
+  .bento{grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:10px}
+  .bento .c7,.bento .c5,.bento .c8{grid-column:span 2}
+  .bento .c4{grid-column:span 1}
+  .bento .c4 .bx-in{padding:18px}
+  .bento .c4 h3{font-size:16px;gap:8px;flex-direction:column;align-items:flex-start}
+  .bento .c4 p{font-size:13.5px}
+  .spheres{grid-template-columns:1fr 1fr!important}
+  .sec{padding-block:72px}
+  .crisis.c6,.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:4px 20px 8px;scrollbar-width:none}
+  .crisis.c6::-webkit-scrollbar,.steps::-webkit-scrollbar{display:none}
+  .crisis.c6>.cc{flex:0 0 78%;scroll-snap-align:start}
+  .steps>.stp{flex:0 0 72%;scroll-snap-align:start}
+  .crisis-head{margin-bottom:28px}
+  .swipe-hint{display:block}
+  .stp .num{font-size:44px}
+  .stp h3{margin-top:14px}
+}
+html,body{overflow-x:clip}
 </style>
 </head>
 <body>
@@ -403,10 +430,10 @@ footer a{color:rgba(255,255,255,.75)}
 <!-- NAV -->
 <nav class="nav" id="nav" aria-label="Principal">
   <a href="#topo" class="logo" aria-label="Anadem, início"><span class="lw"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="255 395 1420 290"><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 650.238281 469.5 L 648.15625 469.5 C 633.113281 469.5 620.5625 472.742188 610.5 479.21875 C 600.433594 485.699219 592.855469 495.351562 587.765625 508.195312 C 586.109375 512.382812 584.722656 516.914062 583.605469 521.78125 L 583.605469 475.398438 L 545.429688 475.398438 L 545.429688 663.84375 L 593.667969 663.84375 L 593.667969 553.136719 C 593.667969 540.878906 597.3125 531.097656 604.601562 523.8125 C 611.886719 516.523438 621.429688 512.878906 633.230469 512.878906 C 644.796875 512.878906 653.878906 516.46875 660.476562 523.640625 C 667.070312 530.8125 670.367188 540.183594 670.367188 551.75 L 670.367188 663.84375 L 718.605469 663.84375 L 718.605469 555.914062 C 718.605469 527.226562 712.820312 505.652344 701.25 491.191406 C 689.679688 476.734375 672.675781 469.5 650.238281 469.5 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 838.507812 630.703125 C 832.835938 633.132812 826.648438 634.347656 819.941406 634.347656 C 808.835938 634.347656 800.332031 631.6875 794.433594 626.363281 C 788.535156 621.042969 785.582031 614.101562 785.582031 605.539062 C 785.582031 596.984375 788.535156 589.984375 794.433594 584.542969 C 800.332031 579.113281 808.835938 576.390625 819.941406 576.390625 L 859.15625 576.390625 L 859.15625 594.085938 C 858.691406 604.269531 856.554688 612.308594 852.738281 618.207031 C 848.917969 624.109375 844.175781 628.273438 838.507812 630.703125 M 866.269531 480.257812 C 853.429688 475.171875 837.292969 472.621094 817.859375 472.621094 C 811.609375 472.621094 804.960938 472.683594 797.902344 472.796875 C 790.84375 472.914062 783.960938 473.203125 777.253906 473.664062 C 770.539062 474.128906 764.527344 474.59375 759.207031 475.050781 L 759.207031 516.003906 C 765.683594 515.542969 773.027344 515.136719 781.246094 514.789062 C 789.453125 514.441406 797.609375 514.152344 805.710938 513.921875 C 813.808594 513.695312 820.746094 513.574219 826.535156 513.574219 C 837.640625 513.574219 845.847656 516.238281 851.175781 521.558594 C 856.492188 526.878906 859.15625 534.976562 859.15625 545.851562 L 859.15625 547.585938 L 820.636719 547.585938 C 803.976562 547.585938 789.453125 549.785156 777.082031 554.179688 C 764.699219 558.574219 755.097656 565.167969 748.273438 573.960938 C 741.449219 582.753906 738.035156 594.085938 738.035156 607.96875 C 738.035156 620.695312 740.867188 631.570312 746.539062 640.59375 C 752.207031 649.613281 760.191406 656.558594 770.484375 661.414062 C 780.777344 666.273438 792.753906 668.703125 806.40625 668.703125 C 819.59375 668.703125 830.753906 666.328125 839.894531 661.589844 C 849.03125 656.851562 856.203125 649.960938 861.410156 640.941406 C 863.730469 636.921875 865.621094 632.464844 867.136719 627.621094 L 867.136719 663.84375 L 905.3125 663.84375 L 905.3125 546.890625 C 905.3125 529.308594 902.015625 515.082031 895.421875 504.203125 C 888.828125 493.332031 879.109375 485.351562 866.269531 480.257812 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1080.570312 575.347656 C 1080.570312 586.453125 1078.195312 596.117188 1073.453125 604.324219 C 1068.710938 612.542969 1062.402344 618.789062 1054.542969 623.066406 C 1046.671875 627.351562 1037.996094 629.488281 1028.511719 629.488281 C 1018.328125 629.488281 1009.25 627.058594 1001.269531 622.199219 C 993.285156 617.339844 986.980469 610.460938 982.355469 601.550781 C 977.726562 592.648438 975.414062 582.175781 975.414062 570.140625 C 975.414062 558.117188 977.671875 547.585938 982.183594 538.5625 C 986.691406 529.539062 992.941406 522.542969 1000.925781 517.566406 C 1008.902344 512.59375 1018.097656 510.105469 1028.511719 510.105469 C 1037.761719 510.105469 1046.324219 512.132812 1054.195312 516.175781 C 1062.058594 520.226562 1068.421875 526.015625 1073.28125 533.53125 C 1078.140625 541.050781 1080.570312 550.359375 1080.570312 561.464844 Z M 1079.183594 502.261719 C 1072.890625 492.214844 1064.972656 484.46875 1055.40625 479.042969 C 1044.183594 472.683594 1031.167969 469.5 1016.367188 469.5 C 1002.945312 469.5 990.742188 471.988281 979.753906 476.960938 C 968.761719 481.941406 959.390625 488.820312 951.640625 497.609375 C 943.890625 506.40625 937.875 516.695312 933.597656 528.496094 C 929.3125 540.296875 927.175781 552.910156 927.175781 566.324219 L 927.175781 573.613281 C 927.175781 587.265625 929.371094 599.933594 933.769531 611.613281 C 938.160156 623.300781 944.410156 633.535156 952.511719 642.328125 C 960.605469 651.125 970.210938 657.945312 981.3125 662.804688 C 992.421875 667.664062 1004.566406 670.089844 1017.753906 670.089844 C 1032.554688 670.089844 1045.804688 666.90625 1057.488281 660.546875 C 1069.171875 654.1875 1078.601562 644.585938 1085.773438 631.742188 C 1087.03125 629.488281 1088.183594 627.132812 1089.246094 624.683594 L 1089.246094 663.84375 L 1127.417969 663.84375 L 1127.417969 410.503906 L 1079.183594 410.503906 Z M 1079.183594 502.261719 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1220.078125 516.003906 C 1227.476562 511.144531 1236.5 508.714844 1247.144531 508.714844 C 1257.785156 508.714844 1266.636719 511.03125 1273.695312 515.65625 C 1280.75 520.285156 1286.015625 526.878906 1289.484375 535.4375 C 1291.460938 540.308594 1292.851562 545.757812 1293.703125 551.75 L 1199.011719 551.75 C 1199.964844 546.40625 1201.371094 541.484375 1203.246094 537 C 1207.0625 527.863281 1212.667969 520.863281 1220.078125 516.003906 M 1298.335938 482.164062 C 1284.566406 473.261719 1267.503906 468.804688 1247.144531 468.804688 C 1231.644531 468.804688 1217.996094 471.527344 1206.195312 476.960938 C 1194.394531 482.398438 1184.503906 489.6875 1176.523438 498.824219 C 1168.539062 507.96875 1162.523438 518.378906 1158.476562 530.058594 C 1154.425781 541.746094 1152.402344 553.832031 1152.402344 566.324219 L 1152.402344 572.917969 C 1152.402344 584.953125 1154.425781 596.75 1158.476562 608.316406 C 1162.523438 619.890625 1168.539062 630.355469 1176.523438 639.726562 C 1184.503906 649.09375 1194.570312 656.558594 1206.714844 662.109375 C 1218.863281 667.664062 1233.03125 670.4375 1249.230469 670.4375 C 1264.726562 670.4375 1278.554688 667.777344 1290.699219 662.457031 C 1302.847656 657.136719 1312.851562 649.613281 1320.71875 639.898438 C 1328.582031 630.183594 1333.90625 618.847656 1336.683594 605.886719 L 1292.261719 605.886719 C 1290.179688 612.828125 1285.433594 618.671875 1278.03125 623.414062 C 1270.628906 628.160156 1261.027344 630.527344 1249.230469 630.527344 C 1237.429688 630.527344 1227.710938 627.925781 1220.078125 622.722656 C 1212.441406 617.515625 1206.769531 610.347656 1203.070312 601.203125 C 1200.613281 595.140625 1198.992188 588.480469 1198.167969 581.246094 L 1339.808594 581.246094 L 1339.808594 563.894531 C 1339.808594 547.238281 1336.335938 531.679688 1329.398438 517.21875 C 1322.457031 502.761719 1312.097656 491.074219 1298.335938 482.164062 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1642.949219 508.542969 C 1637.972656 495.699219 1630.632812 485.984375 1620.914062 479.390625 C 1611.195312 472.796875 1599.050781 469.5 1584.472656 469.5 L 1582.394531 469.5 C 1568.042969 469.5 1556.070312 472.796875 1546.472656 479.390625 C 1536.867188 485.984375 1529.582031 495.699219 1524.609375 508.542969 C 1524.171875 509.667969 1523.761719 510.824219 1523.363281 511.996094 C 1522.984375 510.824219 1522.59375 509.667969 1522.179688 508.542969 C 1517.433594 495.699219 1510.261719 485.984375 1500.664062 479.390625 C 1491.058594 472.796875 1478.972656 469.5 1464.394531 469.5 L 1462.3125 469.5 C 1447.96875 469.5 1435.992188 472.796875 1426.394531 479.390625 C 1416.792969 485.984375 1409.5625 495.699219 1404.707031 508.542969 C 1403.199219 512.523438 1401.925781 516.800781 1400.886719 521.371094 L 1400.886719 475.398438 L 1362.714844 475.398438 L 1362.714844 663.84375 L 1410.949219 663.84375 L 1410.949219 553.136719 C 1410.949219 540.878906 1414.304688 531.101562 1421.015625 523.8125 C 1427.722656 516.523438 1436.632812 512.882812 1447.738281 512.882812 C 1458.84375 512.882812 1467.402344 516.410156 1473.417969 523.464844 C 1479.433594 530.523438 1482.445312 539.949219 1482.445312 551.75 L 1482.445312 663.84375 L 1530.683594 663.84375 L 1530.683594 553.136719 C 1530.683594 540.878906 1534.035156 531.101562 1540.746094 523.8125 C 1547.453125 516.523438 1556.363281 512.882812 1567.46875 512.882812 C 1578.574219 512.882812 1587.132812 516.410156 1593.152344 523.464844 C 1599.164062 530.523438 1602.175781 539.949219 1602.175781 551.75 L 1602.175781 663.84375 L 1650.410156 663.84375 L 1650.410156 556.261719 C 1650.410156 537.292969 1647.921875 521.382812 1642.949219 508.542969 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 478.644531 550.976562 C 464.171875 557.824219 449.347656 566.621094 434.753906 577.226562 L 434.867188 577.507812 L 434.363281 577.507812 C 429.035156 581.390625 423.742188 585.519531 418.507812 589.878906 C 402.960938 602.832031 389.363281 614.820312 377.996094 627.03125 C 391.097656 624.871094 406.234375 624.140625 423.257812 624.140625 L 453.894531 624.140625 L 469.546875 662.746094 L 470.007812 663.890625 L 524.453125 663.890625 L 523.429688 661.371094 Z M 478.644531 550.976562 "/><path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 425.347656 553.875 C 440.828125 548.199219 457.230469 543.613281 474.441406 540.617188 L 421.734375 410.707031 L 421.269531 409.5625 L 373.683594 409.5625 L 373.21875 410.707031 L 271.519531 661.371094 L 270.496094 663.890625 C 270.5 663.886719 301.925781 624.601562 355.027344 589.703125 L 397.472656 484.683594 Z M 425.347656 553.875 "/><path fill-rule="nonzero" fill="rgb(37.817383%, 68.92395%, 52.133179%)" fill-opacity="1" d="M 474.441406 540.617188 C 457.230469 543.613281 440.828125 548.199219 425.347656 553.875 C 399.066406 563.515625 375.445312 576.28125 355.023438 589.703125 C 301.925781 624.601562 270.5 663.886719 270.496094 663.890625 L 351.75 663.890625 C 358.238281 650.6875 367.089844 638.753906 377.996094 627.03125 C 389.363281 614.820312 402.960938 602.832031 418.507812 589.878906 C 423.742188 585.519531 429.035156 581.394531 434.363281 577.507812 C 434.496094 577.414062 434.625 577.320312 434.753906 577.226562 C 449.347656 566.621094 464.171875 557.824219 478.644531 550.976562 C 492.546875 544.398438 506.121094 539.609375 518.832031 536.746094 C 518.851562 536.738281 518.882812 536.726562 518.882812 536.726562 C 503.554688 536.726562 488.722656 538.128906 474.441406 540.617188 "/></svg></span><span class="ld"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="255 395 1420 290"><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 650.238281 469.953125 L 648.15625 469.953125 C 633.113281 469.953125 620.5625 473.195312 610.5 479.671875 C 600.433594 486.152344 592.855469 495.808594 587.765625 508.648438 C 586.109375 512.835938 584.722656 517.371094 583.605469 522.234375 L 583.605469 475.855469 L 545.429688 475.855469 L 545.429688 664.300781 L 593.667969 664.300781 L 593.667969 553.59375 C 593.667969 541.332031 597.3125 531.554688 604.601562 524.265625 C 611.886719 516.976562 621.429688 513.335938 633.230469 513.335938 C 644.796875 513.335938 653.878906 516.925781 660.476562 524.09375 C 667.070312 531.269531 670.367188 540.636719 670.367188 552.203125 L 670.367188 664.300781 L 718.605469 664.300781 L 718.605469 556.367188 C 718.605469 527.683594 712.820312 506.105469 701.25 491.644531 C 689.679688 477.1875 672.675781 469.953125 650.238281 469.953125 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 838.507812 631.15625 C 832.835938 633.585938 826.648438 634.800781 819.941406 634.800781 C 808.835938 634.800781 800.332031 632.144531 794.433594 626.816406 C 788.535156 621.496094 785.582031 614.558594 785.582031 605.996094 C 785.582031 597.4375 788.535156 590.4375 794.433594 585 C 800.332031 579.566406 808.835938 576.84375 819.941406 576.84375 L 859.15625 576.84375 L 859.15625 594.542969 C 858.691406 604.726562 856.554688 612.761719 852.738281 618.664062 C 848.917969 624.5625 844.175781 628.726562 838.507812 631.15625 M 866.269531 480.714844 C 853.429688 475.625 837.292969 473.078125 817.859375 473.078125 C 811.609375 473.078125 804.960938 473.136719 797.902344 473.25 C 790.84375 473.371094 783.960938 473.660156 777.253906 474.117188 C 770.539062 474.585938 764.527344 475.046875 759.207031 475.507812 L 759.207031 516.457031 C 765.683594 515.996094 773.027344 515.589844 781.246094 515.246094 C 789.453125 514.898438 797.609375 514.609375 805.710938 514.375 C 813.808594 514.148438 820.746094 514.03125 826.535156 514.03125 C 837.640625 514.03125 845.847656 516.691406 851.175781 522.011719 C 856.492188 527.335938 859.15625 535.429688 859.15625 546.304688 L 859.15625 548.039062 L 820.636719 548.039062 C 803.976562 548.039062 789.453125 550.238281 777.082031 554.632812 C 764.699219 559.03125 755.097656 565.625 748.273438 574.414062 C 741.449219 583.210938 738.035156 594.542969 738.035156 608.425781 C 738.035156 621.152344 740.867188 632.023438 746.539062 641.046875 C 752.207031 650.070312 760.191406 657.011719 770.484375 661.871094 C 780.777344 666.730469 792.753906 669.160156 806.40625 669.160156 C 819.59375 669.160156 830.753906 666.785156 839.894531 662.042969 C 849.03125 657.304688 856.203125 650.417969 861.410156 641.394531 C 863.730469 637.375 865.621094 632.921875 867.136719 628.078125 L 867.136719 664.300781 L 905.3125 664.300781 L 905.3125 547.34375 C 905.3125 529.765625 902.015625 515.539062 895.421875 504.65625 C 888.828125 493.785156 879.109375 485.804688 866.269531 480.714844 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 1080.570312 575.800781 C 1080.570312 586.910156 1078.195312 596.570312 1073.453125 604.78125 C 1068.710938 612.996094 1062.402344 619.242188 1054.542969 623.523438 C 1046.671875 627.804688 1037.996094 629.941406 1028.511719 629.941406 C 1018.328125 629.941406 1009.25 627.511719 1001.269531 622.65625 C 993.285156 617.792969 986.980469 610.914062 982.355469 602.003906 C 977.726562 593.101562 975.414062 582.628906 975.414062 570.59375 C 975.414062 558.570312 977.671875 548.039062 982.183594 539.015625 C 986.691406 529.992188 992.941406 522.996094 1000.925781 518.019531 C 1008.902344 513.046875 1018.097656 510.558594 1028.511719 510.558594 C 1037.761719 510.558594 1046.324219 512.585938 1054.195312 516.628906 C 1062.058594 520.683594 1068.421875 526.46875 1073.28125 533.984375 C 1078.140625 541.503906 1080.570312 550.816406 1080.570312 561.921875 Z M 1079.183594 502.714844 C 1072.890625 492.667969 1064.972656 484.925781 1055.40625 479.5 C 1044.183594 473.136719 1031.167969 469.953125 1016.367188 469.953125 C 1002.945312 469.953125 990.742188 472.441406 979.753906 477.414062 C 968.761719 482.394531 959.390625 489.273438 951.640625 498.066406 C 943.890625 506.859375 937.875 517.152344 933.597656 528.949219 C 929.3125 540.75 927.175781 553.363281 927.175781 566.78125 L 927.175781 574.066406 C 927.175781 587.722656 929.371094 600.390625 933.769531 612.070312 C 938.160156 623.753906 944.410156 633.992188 952.511719 642.78125 C 960.605469 651.578125 970.210938 658.402344 981.3125 663.257812 C 992.421875 668.117188 1004.566406 670.542969 1017.753906 670.542969 C 1032.554688 670.542969 1045.804688 667.363281 1057.488281 661 C 1069.171875 654.640625 1078.601562 645.039062 1085.773438 632.199219 C 1087.03125 629.945312 1088.183594 627.585938 1089.246094 625.136719 L 1089.246094 664.296875 L 1127.417969 664.296875 L 1127.417969 410.957031 L 1079.183594 410.957031 Z M 1079.183594 502.714844 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 1220.078125 516.457031 C 1227.476562 511.597656 1236.5 509.171875 1247.144531 509.171875 C 1257.785156 509.171875 1266.636719 511.484375 1273.695312 516.109375 C 1280.75 520.742188 1286.015625 527.335938 1289.484375 535.894531 C 1291.460938 540.761719 1292.851562 546.210938 1293.703125 552.203125 L 1199.011719 552.203125 C 1199.964844 546.859375 1201.371094 541.9375 1203.246094 537.457031 C 1207.0625 528.316406 1212.667969 521.316406 1220.078125 516.457031 M 1298.335938 482.621094 C 1284.566406 473.714844 1267.503906 469.261719 1247.144531 469.261719 C 1231.644531 469.261719 1217.996094 471.984375 1206.195312 477.414062 C 1194.394531 482.855469 1184.503906 490.140625 1176.523438 499.28125 C 1168.539062 508.421875 1162.523438 518.832031 1158.476562 530.511719 C 1154.425781 542.199219 1152.402344 554.285156 1152.402344 566.78125 L 1152.402344 573.375 C 1152.402344 585.40625 1154.425781 597.207031 1158.476562 608.773438 C 1162.523438 620.34375 1168.539062 630.808594 1176.523438 640.179688 C 1184.503906 649.550781 1194.570312 657.011719 1206.714844 662.5625 C 1218.863281 668.117188 1233.03125 670.890625 1249.230469 670.890625 C 1264.726562 670.890625 1278.554688 668.230469 1290.699219 662.910156 C 1302.847656 657.589844 1312.851562 650.070312 1320.71875 640.351562 C 1328.582031 630.636719 1333.90625 619.300781 1336.683594 606.34375 L 1292.261719 606.34375 C 1290.179688 613.285156 1285.433594 619.128906 1278.03125 623.871094 C 1270.628906 628.613281 1261.027344 630.980469 1249.230469 630.980469 C 1237.429688 630.980469 1227.710938 628.378906 1220.078125 623.175781 C 1212.441406 617.96875 1206.769531 610.800781 1203.070312 601.660156 C 1200.613281 595.597656 1198.992188 588.933594 1198.167969 581.703125 L 1339.808594 581.703125 L 1339.808594 564.351562 C 1339.808594 547.691406 1336.335938 532.136719 1329.398438 517.671875 C 1322.457031 503.21875 1312.097656 491.53125 1298.335938 482.621094 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 1642.949219 508.996094 C 1637.972656 496.15625 1630.632812 486.4375 1620.914062 479.84375 C 1611.195312 473.25 1599.050781 469.953125 1584.472656 469.953125 L 1582.394531 469.953125 C 1568.042969 469.953125 1556.070312 473.25 1546.472656 479.84375 C 1536.867188 486.4375 1529.582031 496.15625 1524.609375 508.996094 C 1524.171875 510.121094 1523.761719 511.28125 1523.363281 512.453125 C 1522.984375 511.28125 1522.59375 510.121094 1522.179688 508.996094 C 1517.433594 496.15625 1510.261719 486.4375 1500.664062 479.84375 C 1491.058594 473.25 1478.972656 469.953125 1464.394531 469.953125 L 1462.3125 469.953125 C 1447.96875 469.953125 1435.992188 473.25 1426.394531 479.84375 C 1416.792969 486.4375 1409.5625 496.15625 1404.707031 508.996094 C 1403.199219 512.976562 1401.925781 517.253906 1400.886719 521.828125 L 1400.886719 475.851562 L 1362.714844 475.851562 L 1362.714844 664.300781 L 1410.949219 664.300781 L 1410.949219 553.589844 C 1410.949219 541.332031 1414.304688 531.554688 1421.015625 524.265625 C 1427.722656 516.976562 1436.632812 513.335938 1447.738281 513.335938 C 1458.84375 513.335938 1467.402344 516.863281 1473.417969 523.921875 C 1479.433594 530.980469 1482.445312 540.402344 1482.445312 552.203125 L 1482.445312 664.300781 L 1530.683594 664.300781 L 1530.683594 553.589844 C 1530.683594 541.332031 1534.035156 531.554688 1540.746094 524.265625 C 1547.453125 516.976562 1556.363281 513.335938 1567.46875 513.335938 C 1578.574219 513.335938 1587.132812 516.863281 1593.152344 523.921875 C 1599.164062 530.980469 1602.175781 540.402344 1602.175781 552.203125 L 1602.175781 664.300781 L 1650.410156 664.300781 L 1650.410156 556.714844 C 1650.410156 537.75 1647.921875 521.835938 1642.949219 508.996094 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 478.644531 551.429688 C 464.171875 558.28125 449.347656 567.074219 434.753906 577.679688 L 434.867188 577.960938 L 434.363281 577.960938 C 429.035156 581.847656 423.742188 585.972656 418.507812 590.332031 C 402.960938 603.289062 389.363281 615.273438 377.996094 627.488281 C 391.097656 625.324219 406.234375 624.597656 423.257812 624.597656 L 453.894531 624.597656 L 469.546875 663.203125 L 470.007812 664.34375 L 524.453125 664.34375 L 523.429688 661.824219 Z M 478.644531 551.429688 "/><path fill-rule="nonzero" fill="rgb(2.880859%, 14.627075%, 11.627197%)" fill-opacity="1" d="M 425.347656 554.332031 C 440.828125 548.652344 457.230469 544.070312 474.441406 541.070312 L 421.734375 411.160156 L 421.269531 410.015625 L 373.683594 410.015625 L 373.21875 411.160156 L 271.519531 661.824219 L 270.496094 664.34375 C 270.5 664.339844 301.925781 625.054688 355.027344 590.15625 L 397.472656 485.140625 Z M 425.347656 554.332031 "/><path fill-rule="nonzero" fill="rgb(37.817383%, 68.92395%, 52.133179%)" fill-opacity="1" d="M 474.441406 541.070312 C 457.230469 544.066406 440.828125 548.652344 425.347656 554.332031 C 399.066406 563.96875 375.445312 576.734375 355.023438 590.15625 C 301.925781 625.054688 270.5 664.339844 270.496094 664.34375 L 351.75 664.34375 C 358.238281 651.140625 367.089844 639.210938 377.996094 627.488281 C 389.363281 615.273438 402.960938 603.289062 418.507812 590.332031 C 423.742188 585.972656 429.035156 581.847656 434.363281 577.960938 C 434.496094 577.867188 434.625 577.773438 434.753906 577.679688 C 449.347656 567.074219 464.171875 558.28125 478.644531 551.429688 C 492.546875 544.851562 506.121094 540.0625 518.832031 537.203125 C 518.851562 537.195312 518.882812 537.179688 518.882812 537.179688 C 503.554688 537.179688 488.722656 538.585938 474.441406 541.070312 "/></svg></span></a>
-  <a class="lk" href="#crise">Como funciona</a>
+  <a class="lk" href="#crise">Riscos</a>
   <a class="lk" href="#coberturas">Coberturas</a>
   <a class="lk" href="#duvidas">Dúvidas</a>
-  <a class="btn btn-gold" href="#simulador" data-go-sim>Diagnóstico <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+  <a class="btn btn-gold" href="#simulador" data-go-sim>Receber proposta <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
 </nav>
 
 <!-- HERO -->
@@ -415,16 +442,15 @@ footer a{color:rgba(255,255,255,.75)}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow rv"><i></i>Médicos, dentistas e clínicas</span>
-      <h1 class="rv d1">Se a citação chegar <span class="serif">amanhã,</span> quem vai te defender?</h1>
-      <p class="lede rv d2">Defesa jurídica nas esferas <b>cível, ética, criminal e administrativa</b>, indenização de até <b>R$ 1 milhão</b> e plantão 24h, numa única assinatura. Descubra em 30 segundos o quanto você está exposto.</p>
+      <h1 class="rv d1">Você protege seus pacientes. <span class="serif">Quem protege a sua carreira?</span></h1>
+      <p class="lede rv d2">Defesa jurídica, indenização e crise de imagem num só plano. Veja em 30 segundos o quanto você está exposto.</p>
       <div class="hero-ctas rv d3">
-        <a class="btn btn-gold" href="#simulador" data-go-sim>Fazer meu diagnóstico <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <a class="btn btn-ghost" href="#crise">Ver o que acontece num processo</a>
+        <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
       </div>
             <div class="proof rv d4">
-        <div><strong>28 anos</strong><span>defendendo profissionais da saúde</span></div>
-        <div><strong>+30 mil</strong><span>profissionais protegidos</span></div>
-        <div><strong>164</strong><span>advogados credenciados em direito médico</span></div>
+        <div><strong>28 anos</strong><span>de atuação nacional</span></div>
+        <div><strong>+30 mil</strong><span>clientes atendidos</span></div>
+        <div><strong>+100</strong><span>escritórios credenciados</span></div>
       </div>
     </div>
 
@@ -445,9 +471,8 @@ footer a{color:rgba(255,255,255,.75)}
   <div class="wrap">
     <div class="crisis-head">
       <div>
-        <span class="eyebrow rv"><i></i>Um processo, passo a passo</span>
-        <h2 class="h2 rv d1">Você não precisa errar para ser <span class="serif">processado.</span></h2>
-        <p class="sub rv d2">Uma complicação esperada ou um paciente insatisfeito bastam. Veja o caminho de um caso real nas duas situações.</p>
+        <span class="eyebrow rv"><i></i>O risco</span>
+        <h2 class="h2 rv d1">Você não precisa cometer um erro para ser <span class="serif">processado.</span></h2>
       </div>
       <div class="toggle rv d2" role="tablist" aria-label="Comparar">
         <span class="pill" id="pill"></span>
@@ -455,55 +480,56 @@ footer a{color:rgba(255,255,255,.75)}
         <button role="tab" id="tCom" aria-selected="false">Com a Anadem</button>
       </div>
     </div>
-    <div class="crisis" id="crisis">
-      <div class="cc rv"><div class="cc-in"><span class="n">01</span><h3>Chega a citação</h3><div class="st"><p class="sem"><span class="b">Por sua conta</span><br>Você procura um advogado que entenda de medicina e negocia honorários no susto.</p><p class="com"><span class="b">Coberto</span><br>Você comunica o caso e um escritório credenciado em direito médico assume a defesa.</p></div></div></div>
-      <div class="cc rv d1"><div class="cc-in"><span class="n">02</span><h3>Vem a perícia</h3><div class="st"><p class="sem"><span class="b">Por sua conta</span><br>Perito, assistente técnico e custas saem do seu bolso, ganhe ou perca.</p><p class="com"><span class="b">Coberto</span><br>Custas e honorários de perito e assistente técnico entram no plano, conforme o Regulamento.</p></div></div></div>
-      <div class="cc rv d2"><div class="cc-in"><span class="n">03</span><h3>O paciente denuncia no CRM</h3><div class="st"><p class="sem"><span class="b">Por sua conta</span><br>Outro processo, outra defesa, outro advogado. O RC comum costuma parar no cível.</p><p class="com"><span class="b">Coberto</span><br>A esfera ética faz parte da mesma proteção. Criminal e administrativa também.</p></div></div></div>
-      <div class="cc rv d3"><div class="cc-in"><span class="n">04</span><h3>O caso vai para as redes</h3><div class="st"><p class="sem"><span class="b">Por sua conta</span><br>Você responde sozinho enquanto o seu nome circula no grupo do bairro.</p><p class="com"><span class="b">Coberto</span><br>Comitê de crise com jornalistas, advogados e psicólogos, acionado em até 24h úteis.</p></div></div></div>
-      <div class="cc rv d4"><div class="cc-in"><span class="n">05</span><h3>Sai a condenação</h3><div class="st"><p class="sem"><span class="b">Por sua conta</span><br>A indenização é paga com o seu patrimônio: casa, carro, reserva da família.</p><p class="com"><span class="b">Coberto</span><br>Indenização até o limite contratado, por apólice coletiva de RC Profissional.</p></div></div></div>
+    <div class="crisis c6" id="crisis">
+      <div class="cc rv"><div class="cc-in"><span class="n">01</span><h3>Processo judicial</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>Anos de defesa e custo alto, ganhe ou perca.</p><p class="com"><span class="b">Com a Anadem</span><br>Advogado especialista, sem limite de processos.*</p></div></div></div>
+      <div class="cc rv d1"><div class="cc-in"><span class="n">02</span><h3>Denúncia no CRM ou CRO</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>Pode limitar o exercício da profissão.</p><p class="com"><span class="b">Com a Anadem</span><br>Defesa ética e administrativa.</p></div></div></div>
+      <div class="cc rv d2"><div class="cc-in"><span class="n">03</span><h3>Caso nas redes</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>A reputação de décadas cai em horas.</p><p class="com"><span class="b">Com a Anadem</span><br>Gestão de crise com mais de 2 mil casos.</p></div></div></div>
+      <div class="cc rv"><div class="cc-in"><span class="n">04</span><h3>Condenação</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>Seus bens e a reserva da família.</p><p class="com"><span class="b">Com a Anadem</span><br>Indenização de até R$ 1 mi (PF) e R$ 2 mi (PJ).*</p></div></div></div>
+      <div class="cc rv d1"><div class="cc-in"><span class="n">05</span><h3>Urgência no fim de semana</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>Ninguém para ligar.</p><p class="com"><span class="b">Com a Anadem</span><br>Plantão jurídico 24h, todo dia.</p></div></div></div>
+      <div class="cc rv d2"><div class="cc-in"><span class="n">06</span><h3>Perícia e custas</h3><div class="st"><p class="sem"><span class="b">O risco</span><br>Saem do seu bolso, mesmo sem condenação.</p><p class="com"><span class="b">Com a Anadem</span><br>Custeio de honorários e perícias.*</p></div></div></div>
     </div>
+    <p class="swipe-hint">Deslize para ver os 6 riscos →</p>
     <div class="crisis-sum sem rv" id="crisisSum">
-      <p id="crisisTxt">Sem proteção, <span>cada etapa é uma conta nova</span> e a defesa depende de quem você conseguir achar na semana da citação.</p>
-      <a class="btn btn-gold" href="#simulador" data-go-sim>Ver minha exposição <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      <p id="crisisTxt">Sem proteção, <span>a conta é sua.</span></p>
+      <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
-  </div>
+      </div>
 </section>
 
 <!-- COBERTURAS -->
 <section class="sec dark" id="coberturas">
   <div class="wrap">
     <span class="eyebrow rv"><i></i>O que está incluso</span>
-    <h2 class="h2 rv d1">Uma assinatura cobre o que hoje exigiria <span class="serif">quatro advogados.</span></h2>
-    <p class="sub rv d2">Defesa desde a primeira notificação, em todas as instâncias, sem limite de número de processos.</p>
+    <h2 class="h2 rv d1">Antes, durante e depois <span class="serif">de um conflito.</span></h2>
     <div class="bento">
       <div class="bx c7 rv"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>Defesa nas 4 esferas</h3><p>Escritórios credenciados em direito médico e odontológico, em todo o Brasil.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>Defesa nas 4 esferas</h3><p>Escritórios especialistas em direito médico, em todo o Brasil.*</p>
         <div class="spheres">
           <div><b>Cível</b><small>ações de indenização</small></div>
           <div><b>Ética</b><small>CRM e CRO</small></div>
           <div><b>Criminal</b><small>crimes culposos</small></div>
-          <div><b>Administrativa</b><small>Anvisa, vigilância, ANS</small></div>
+          <div><b>Administrativa</b><small>órgãos de saúde</small></div>
         </div>
       </div></div>
       <div class="bx c5 rv d1"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h3"/></svg></span>Indenização</h3><p>Paga por apólice coletiva de RC Profissional, sem franquia para pessoa física.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h3"/></svg></span>Indenização</h3><p>Seu patrimônio fora do risco.*</p>
         <div class="bignum">R$ 1 mi<small>PF</small></div>
-        <p style="margin-top:10px">Até R$ 2 milhões para clínicas.</p>
+        <p style="margin-top:10px">R$ 2 mi para clínicas.</p>
       </div></div>
       <div class="bx c4 rv"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Retroatividade de 5 anos</h3><p>No plano Black, atos dos últimos 5 anos entram na proteção. Quem já tem RC sem interrupção mantém a data atual sem custo.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Retroatividade</h3><p>Atos dos últimos 5 anos (plano Black).</p>
       </div></div>
       <div class="bx c4 rv d1"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9h8M8 12h5"/></svg></span>Crise de imagem</h3><p>+1.500 crises atendidas em 10 anos, com 95% de resolução. Inclui apoio psicológico.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9h8M8 12h5"/></svg></span>Crise de imagem</h3><p>+2 mil crises gerenciadas.</p>
       </div></div>
       <div class="bx c4 rv d2"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></span>Plantão 24 horas</h3><p>Central 0800-61-3333 todos os dias do ano, inclusive no fim de semana do seu plantão.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></span>Plantão 24h</h3><p>0800-61-3333, todos os dias.</p>
       </div></div>
       <div class="bx c8 rv"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg></span>Prevenção que vira defesa</h3><p>Modelos de TCLE prontos, orientação sobre publicidade médica e cursos da Anadem Academy. Com o Estatuto dos Direitos do Paciente (Lei 15.378/2026), o consentimento bem documentado passou a pesar ainda mais.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg></span>Prevenção</h3><p>Modelos de TCLE, publicidade médica e Anadem Academy.</p>
       </div></div>
       <div class="bx c4 rv d1"><div class="bx-in">
-        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></span>Para a sua clínica</h3><p><span class="gold">54%</span> dos processos têm a empresa entre os réus. A proteção do negócio cobre o CNPJ.</p>
+        <h3><span class="bi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>Assistente técnico</h3><p>Para a sua defesa na perícia.*</p>
       </div></div>
     </div>
   </div>
@@ -512,16 +538,15 @@ footer a{color:rgba(255,255,255,.75)}
 <!-- COMPARATIVO -->
 <section class="sec" id="comparar">
   <div class="wrap">
-    <span class="eyebrow rv"><i></i>“Eu já tenho seguro”</span>
+    <span class="eyebrow rv"><i></i>“Já tenho seguro”</span>
     <h2 class="h2 rv d1">O RC do hospital protege o hospital. <span class="serif">Quem protege você?</span></h2>
-    <p class="sub rv d2">Muitos profissionais só descobrem o que a apólice deixa de fora quando chega a primeira notificação. Compare antes.</p>
     <div class="cmp rv d2"><div class="cmp-in">
       <table>
-        <thead><tr><th></th><th>RC comum, em geral</th><th class="us">Anadem</th></tr></thead>
+        <thead><tr><th></th><th>RC comum</th><th class="us">Anadem</th></tr></thead>
         <tbody id="cmpBody"></tbody>
       </table>
     </div></div>
-    <p class="cmp-note rv">Coberturas de RC variam por apólice. Pode ter as duas: a Anadem complementa o seguro que você já tem.</p>
+    <p class="cmp-note rv">Comparação geral. A Anadem complementa o seguro que você já tem.</p>
   </div>
 </section>
 
@@ -531,9 +556,9 @@ footer a{color:rgba(255,255,255,.75)}
     <span class="eyebrow rv"><i></i>O tamanho do risco</span>
     <div class="data-grid">
       <div class="rv d1">
-        <div class="mega">267<small> por dia</small></div>
-        <p class="mega-cap">novos processos por danos na prestação de serviços de saúde no Brasil. Foram 97,5 mil em 2025, 30% a mais que em 2024.</p>
-        <p class="src">Fonte: Conselho Nacional de Justiça (CNJ), novos processos por danos materiais e/ou morais decorrentes da prestação de serviços de saúde, jan. a dez. de 2025.</p>
+        <div class="mega">97,5 mil</div>
+        <p class="mega-cap">processos contra profissionais da saúde em 2025. 267 por dia, 30% a mais que em 2024.</p>
+        <p class="src">Fonte: CNJ, 2025.</p>
       </div>
       <div class="rv d2" id="barsWrap">
         <p style="font:600 15px var(--display);margin:0 0 20px">Especialidades mais demandadas</p>
@@ -541,12 +566,10 @@ footer a{color:rgba(255,255,255,.75)}
           <div class="brow"><span>Ginecologia e obstetrícia</span><div class="tr"><i style="--v:1"></i></div><b>27,1%</b></div>
           <div class="brow"><span>Ortopedia</span><div class="tr"><i style="--v:.579"></i></div><b>15,7%</b></div>
           <div class="brow"><span>Cirurgia plástica</span><div class="tr"><i style="--v:.368"></i></div><b>10%</b></div>
-          <div class="brow"><span>Cirurgia geral</span><div class="tr"><i style="--v:.368"></i></div><b>10%</b></div>
-          <div class="brow"><span>Neurocirurgia</span><div class="tr"><i style="--v:.263"></i></div><b>7,1%</b></div>
-          <div class="brow"><span>Anestesiologia</span><div class="tr"><i style="--v:.21"></i></div><b>5,7%</b></div>
+          <div class="brow"><span>Cirurgia geral</span><div class="tr"><i style="--v:.368"></i></div><b>10%</b></div><b>5,7%</b></div>
         </div>
-        <p class="src">Fonte: levantamento Anadem a partir de decisões judiciais, material institucional 2026.</p>
-        <div class="pjbox"><strong>43%</strong><p>dos médicos e dentistas processados acabam condenados. O bom atendimento reduz o risco, mas não o elimina.</p></div>
+        <p class="src">Fonte: levantamento Anadem, 2026.</p>
+        <div class="pjbox"><strong>43%</strong><p>dos processados acabam condenados.</p></div>
       </div>
     </div>
   </div>
@@ -561,13 +584,13 @@ footer a{color:rgba(255,255,255,.75)}
     </div>
     <div>
       <span class="eyebrow rv"><i></i>Desde 1998</span>
-      <h2 class="h2 rv d1">A maior rede de proteção profissional da saúde <span class="serif">do Brasil.</span></h2>
+      <h2 class="h2 rv d1">28 anos ao lado de <span class="serif">quem cuida.</span></h2>
       <div class="stats">
-        <div class="rv"><strong data-count="3000" data-pre="+">+3.000</strong><span>processos atendidos</span></div>
-        <div class="rv d1"><strong data-count="1500" data-pre="+">+1.500</strong><span>crises de imagem gerenciadas</span></div>
-        <div class="rv d2"><strong>27,75%</strong><span>do mercado de responsabilidade médica</span></div>
+        <div class="rv"><strong data-count="30" data-pre="+" data-suf=" mil">+30 mil</strong><span>clientes atendidos</span></div>
+        <div class="rv d1"><strong data-count="100" data-pre="+">+100</strong><span>escritórios credenciados</span></div>
+        <div class="rv d2"><strong data-count="2" data-pre="+" data-suf=" mil">+2 mil</strong><span>crises de imagem gerenciadas</span></div>
       </div>
-      <p class="allies rv">Parceira de <b>SBCP, SBACV, AMBr, SGOB</b> e de cooperativas e sociedades médicas em todo o país. Certificada em ISO 9001, 27001, 37001 (antissuborno) e 37301 (compliance).</p>
+      <p class="allies rv">Parceira de <b>SBCP, SBACV, AMBr e SGOB</b>. Certificada ISO 9001, 27001, 37001 e 37301.</p>
     </div>
   </div>
 </section>
@@ -575,20 +598,21 @@ footer a{color:rgba(255,255,255,.75)}
 <!-- COMO CONTRATAR -->
 <section class="sec dark" id="contratar">
   <div class="wrap">
-    <span class="eyebrow rv"><i></i>Como contratar</span>
-    <h2 class="h2 rv d1">Comece hoje. <span class="serif">Proteção desde o protocolo.</span></h2>
+    <span class="eyebrow rv"><i></i>Como funciona</span>
+    <h2 class="h2 rv d1">Proteção feita para <span class="serif">a sua especialidade.</span></h2>
     <div class="steps">
-      <div class="stp rv"><div class="stp-in"><div class="num">01</div><h3>Faça o diagnóstico</h3><p>Três perguntas para ver a sua exposição, sem cadastro.</p></div></div>
-      <div class="stp rv d1"><div class="stp-in"><div class="num">02</div><h3>Fale com um especialista</h3><p>Ele confere seu perfil, tira dúvidas e envia a proposta pelo WhatsApp. A ficha leva cerca de 10 minutos.</p></div></div>
-      <div class="stp rv d2"><div class="stp-in"><div class="num">03</div><h3>Proteção desde o protocolo</h3><p>Na pessoa física, a cobertura vale desde o protocolo da proposta. A Comissão de Admissão confirma em até 10 dias úteis.</p></div></div>
+      <div class="stp rv"><div class="stp-in"><div class="num">01</div><h3>Faça o diagnóstico</h3><p>3 perguntas, sem cadastro.</p></div></div>
+      <div class="stp rv d1"><div class="stp-in"><div class="num">02</div><h3>Receba a proposta</h3><p>Um consultor indica o plano certo pelo WhatsApp.</p></div></div>
+      <div class="stp rv d2"><div class="stp-in"><div class="num">03</div><h3>Protegido</h3><p>Na pessoa física, vale desde o protocolo.</p></div></div>
     </div>
+    <div class="rv" style="margin-top:40px"><a class="btn btn-gold" href="#simulador" data-go-sim>Quero ser cliente Anadem <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
   </div>
 </section>
 
 <!-- FAQ -->
 <section class="sec" id="duvidas">
   <div class="wrap faq-grid">
-    <div><span class="eyebrow rv"><i></i>Dúvidas</span><h2 class="h2 rv d1">O que perguntam antes de <span class="serif">contratar.</span></h2></div>
+    <div><span class="eyebrow rv"><i></i>Dúvidas</span><h2 class="h2 rv d1">Dúvidas <span class="serif">rápidas.</span></h2></div>
     <div class="faq rv d1" id="faq"></div>
   </div>
 </section>
@@ -599,9 +623,9 @@ footer a{color:rgba(255,255,255,.75)}
   <div class="wrap">
     <span class="eyebrow rv"><i></i>Sua missão é cuidar</span>
     <h2 class="h2 rv d1">A nossa é <span class="serif">defender você.</span></h2>
-    <p class="sub rv d2">Descubra em 30 segundos o quanto a sua rotina expõe você.</p>
+    <p class="sub rv d2">O risco faz parte da profissão. A proteção é escolha sua.</p>
     <div class="final-ctas rv d3">
-      <a class="btn btn-gold" href="#simulador" data-go-sim>Fazer meu diagnóstico <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
       <a class="btn btn-wa" href="#" data-wa>Falar no WhatsApp <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span></a>
     </div>
   </div>
@@ -618,7 +642,7 @@ footer a{color:rgba(255,255,255,.75)}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-gold" href="#simulador" data-go-sim>Fazer meu diagnóstico grátis <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+<div class="mbar" id="mbar"><a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
 
 <script>
 /* ============ CONFIGURAÇÃO (o time de TI só mexe aqui) ============ */
@@ -767,8 +791,8 @@ function resultado(){
     <p class="q" style="margin-bottom:2px">Sua exposição jurídica</p><p class="qh" style="margin-bottom:10px">${perfilTxt()}</p>
     <div class="gauge"><svg viewBox="0 0 200 112"><path d="M10 102a90 90 0 0 1 180 0" fill="none" stroke="#EFECE3" stroke-width="14" stroke-linecap="round"/><path id="arc" class="arc" d="M10 102a90 90 0 0 1 180 0" fill="none" stroke="${cor}" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg><div class="val"><b id="gN">0</b><span style="color:${cor}">${lv}</span></div></div>
     <div class="pts">${P.map(p=>`<div class="pt"><span class="pi">${I.warn}</span><span>${p}</span></div>`).join('')}</div>
-    <div class="lock"><div class="blur">Proteção indicada para o seu perfil: defesa nas 4 esferas, capital sugerido e retroatividade adequada à sua especialidade.</div><div class="over"><span class="li">${I.lock}</span><span><b>A proteção indicada para o seu perfil</b><small>Um especialista explica em 15 minutos, sem compromisso.</small></span></div></div>
-    <div class="res-cta"><button class="btn btn-gold" data-form>Quero conversar com um especialista ${I.go}</button></div>
+    <div class="lock"><div class="blur">Proteção indicada para o seu perfil: defesa nas 4 esferas, capital sugerido e retroatividade adequada à sua especialidade.</div><div class="over"><span class="li">${I.lock}</span><span><b>A proteção indicada para o seu perfil</b><small>Um consultor apresenta pelo WhatsApp, sem compromisso.</small></span></div></div>
+    <div class="res-cta"><button class="btn btn-gold" data-form>Receber minha proposta ${I.go}</button></div>
     <p class="fine">Estimativa educativa a partir das suas respostas e de dados públicos e da Anadem. Não é parecer jurídico.</p>
   </div>`;
 }
@@ -791,7 +815,7 @@ function maskTel(el){
   el.addEventListener('blur',()=>{ const d=telDig(el.value); if(d) show(telErro(d)); });
 }
 function formulario(){
-  return `<div class="step">${head('Quando prefere conversar?','15 minutos, pelo WhatsApp ou ligação. Sem compromisso.')}
+  return `<div class="step">${head('Receba sua proposta','Um consultor chama você no WhatsApp em até 24h.')}
   <form class="lead-form" id="leadF" novalidate>
     <div class="fld"><input id="fNome" name="nome" placeholder=" " autocomplete="name" required><label for="fNome">Nome completo</label></div>
     <div class="row2">
@@ -801,7 +825,7 @@ function formulario(){
     <span class="chips-lbl">Melhor horário</span>
     <div class="chips">${[['manha','Manhã'],['tarde','Tarde'],['noite','Início da noite']].map(([k,t])=>`<button type="button" data-h="${k}" class="${S.hora===k?'on':''}">${t}</button>`).join('')}</div>
     <label class="chk"><input type="checkbox" id="fOk" checked required><span>Aceito receber o contato da Anadem pelo WhatsApp sobre o meu diagnóstico, conforme a <a href="${CONFIG.privacidade}" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
-    <button class="btn btn-gold" type="submit" style="justify-content:space-between;width:100%">Agendar minha conversa ${I.go}</button>
+    <button class="btn btn-gold" type="submit" style="justify-content:space-between;width:100%">Quero blindar minha carreira ${I.go}</button>
   </form></div>`;
 }
 function waLink(){
@@ -818,7 +842,7 @@ async function enviar(e){
   if(!$('#fOk').checked){ $('#fOk').reportValidity(); return; }
   S.nome=nome; const n=score();
   const lead={nome,whatsapp:'55'+tel,uf,melhor_horario:S.hora||'',tipo:S.tipo,perfil:perfilTxt(),protecao_atual:S.prot,indice:n,nivel:nivel(n)[0],
-    pontos_de_atencao:pontos().map(p=>p.replace(/<[^>]+>/g,'')),origem:'lp-diagnostico-v3',pagina:location.href,...utm,enviado_em:new Date().toISOString()};
+    pontos_de_atencao:pontos().map(p=>p.replace(/<[^>]+>/g,'')),origem:'lp-v5-enxuta',pagina:location.href,...utm,enviado_em:new Date().toISOString()};
   dl('lead_enviado',{tipo:S.tipo,indice:n});
   if(CONFIG.endpoint){ try{ await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead),keepalive:true}); }catch(_){} }
   go('ok');
@@ -828,31 +852,24 @@ async function enviar(e){
 /* ---------- conteúdo ---------- */
 const CHECK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 const CMP=[
-  ['Esferas','Costuma cobrir só a ação cível','Cível, ética (CRM/CRO), criminal e administrativa'],
-  ['Advogado','Você encontra e contrata, muitas vezes com reembolso limitado','Escritório credenciado em direito médico assume desde a primeira notificação'],
-  ['Limite','Pode ser compartilhado com o hospital ou a equipe','Limite seu, de até R$ 1 milhão'],
-  ['Perícia e custas','Sublimites ou fora da apólice','Custas, perito e assistente técnico conforme o plano'],
-  ['Retroatividade','Varia ou não existe','5 anos no Black, ou a sua data atual mantida na portabilidade'],
-  ['Imagem','Raramente incluída','Comitê de crise com jornalistas, advogados e psicólogos'],
+  ['Esferas','Só cível','As 4: cível, ética, criminal, adm.'],
+  ['Advogado','Você procura','Especialista desde a notificação'],
+  ['Limite','Dividido com a equipe','Só seu'],
+  ['Imagem','Raramente','Gestão de crise'],
 ];
 $('#cmpBody').innerHTML=CMP.map(r=>`<tr><td>${r[0]}</td><td class="them">${r[1]}</td><td class="us"><span>${CHECK}${r[2]}</span></td></tr>`).join('');
 
 const FAQ=[
-  ['Já tenho RC pelo hospital ou pela cooperativa. Preciso disso?','<p>Vale conferir quatro pontos da sua apólice: se cobre CRM e criminal, se o limite é só seu, se paga perito e assistente técnico e se tem retroatividade. A Anadem convive com o seu RC. Quem tem RC próprio sem interrupção mantém a data de retroatividade sem custo.</p>'],
-  ['Nunca fui processado. Por que contratar agora?','<p>Porque a proteção precisa existir antes do problema. Processo não coberto é aquele de fato anterior à adesão que você já conhecia. Quem contrata depois da notificação fica de fora. No plano Black, atos dos últimos 5 anos entram na cobertura.</p>'],
-  ['Já respondo a um processo. Posso contratar?','<p>Pode, e a proteção vale para fatos novos. Processos já existentes e fatos que você já conhecia antes da adesão não são cobertos. Declare tudo no questionário: a omissão faz perder a cobertura. O especialista indica o plano certo para o seu caso.</p>'],
-  ['Posso escolher meu próprio advogado?','<p>Sim. Você pode constituir o advogado de seu interesse, respeitados os limites de pagamento do Regulamento da Assistência Profissional da Anadem vigente. A maioria prefere a rede credenciada, especializada em direito médico.</p>'],
-  ['Plantão e residência estão cobertos?','<p>Sim, dentro da especialidade informada na contratação. Por isso o especialista pergunta o que você faz no plantão: declarar certo é o que garante a cobertura.</p>'],
-  ['Quando a proteção começa a valer?','<p>Na pessoa física, a cobertura retroage à data do protocolo da proposta. A Comissão de Admissão analisa em até 10 dias úteis. Na pessoa jurídica, vale a partir do pagamento da primeira mensalidade.</p>'],
-  ['Como eu aciono se for processado?','<p>Avise em até 5 dias após receber citação, intimação ou notificação, pelo e-mail sinistro@anadem.com.br ou pela central 24h 0800-61-3333. A equipe responde em até 5 dias e direciona o caso ao escritório.</p>'],
-  ['Quanto custa?','<p>Depende da especialidade, do capital e do momento da carreira. Há condição especial para residentes e um plano de entrada para quem tem até 12 meses de CRM. Na conversa de 15 minutos o especialista apresenta as opções que fazem sentido para você, por escrito.</p>'],
-  ['Vou receber ligação de vendedor toda hora?','<p>Não. Você escolhe o melhor horário e recebe um contato para a conversa de 15 minutos. Se não fizer sentido agora, é só dizer.</p>'],
-  ['A Anadem é uma seguradora?','<p>A Anadem é uma rede de proteção profissional. A defesa é feita por escritórios de advocacia credenciados e a indenização é paga por apólice coletiva de RC Profissional: Chubb para pessoa física e Ezze Seguros para pessoa jurídica.</p>'],
+  ['Já tenho RC pelo hospital. Preciso?','<p>O RC do hospital costuma cobrir só o cível e dividir o limite. A Anadem cobre CRM, criminal e imagem, com limite só seu.</p>'],
+  ['Nunca fui processado. Por que agora?','<p>A proteção precisa existir antes do problema. Fato já conhecido antes da adesão não é coberto.</p>'],
+  ['Posso escolher meu advogado?','<p>Pode, dentro dos limites do Regulamento. A maioria prefere a rede credenciada, especializada em direito médico.</p>'],
+  ['Quanto custa?','<p>Depende da especialidade e do momento da carreira. Residentes têm condição especial. O consultor mostra as opções por escrito.</p>'],
+  ['A Anadem é seguradora?','<p>Não. A defesa é feita por escritórios credenciados e a indenização é paga por apólice coletiva (Chubb na PF, Ezze na PJ).</p>'],
 ];
 $('#faq').innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="ans">${a}</div></details>`).join('');
 document.querySelectorAll('.faq details').forEach(d=>d.addEventListener('toggle',()=>{ if(d.open){ dl('faq_aberta',{pergunta:d.querySelector('summary').textContent}); document.querySelectorAll('.faq details').forEach(o=>{if(o!==d)o.open=false;}); }}));
 
-const TICK=['Defesa sem limite de processos','Cível, ética, criminal e administrativa','Indenização de até R$ 1 milhão','Retroatividade de até 5 anos','Plantão jurídico 24h','Perito e assistente técnico','Gestão de crise de imagem','Sem franquia na pessoa física','TCLEs prontos'];
+const TICK=['Processos ilimitados','CRM e CRO','Indenização até R$ 2 mi*','Retroatividade 5 anos*','Plantão 24h','Crise de imagem'];
 $('#ticker').innerHTML=[...TICK,...TICK].map(t=>`<span>${t}</span>`).join('');
 
 /* ---------- crise toggle ---------- */
@@ -861,7 +878,7 @@ function setCrise(com){
   const b = com?tC:tS; pill.style.width=b.offsetWidth+'px'; pill.style.transform=`translateX(${b.offsetLeft-5}px)`; pill.style.background=com?'var(--g700)':'var(--alert)';
   tS.classList.toggle('on',!com); tC.classList.toggle('on',com); tS.setAttribute('aria-selected',!com); tC.setAttribute('aria-selected',com);
   cr.classList.toggle('is-com',com); cs.classList.toggle('sem',!com);
-  ct.innerHTML = com ? 'Com a Anadem, <span>uma ligação aciona tudo</span>: advogado, perícia, CRM, imagem e indenização, no mesmo plano.' : 'Sem proteção, <span>cada etapa é uma conta nova</span> e a defesa depende de quem você conseguir achar na semana da citação.';
+  ct.innerHTML = com ? 'Com a Anadem, <span>uma ligação resolve.</span>' : 'Sem proteção, <span>a conta é sua.</span>';
 }
 tS.onclick=()=>{setCrise(false);stopAuto();}; tC.onclick=()=>{setCrise(true);stopAuto();dl('crise_com_anadem');};
 let auto; const stopAuto=()=>clearInterval(auto);
