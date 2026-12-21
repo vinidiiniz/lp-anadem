@@ -422,6 +422,9 @@ footer a{color:rgba(255,255,255,.75)}
   .stp h3{margin-top:14px}
 }
 html,body{overflow-x:clip}
+.mbar{display:none!important}
+.nav.hide{transform:translateX(-50%)}
+.lede{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -433,7 +436,7 @@ html,body{overflow-x:clip}
   <a class="lk" href="#crise">Riscos</a>
   <a class="lk" href="#coberturas">Coberturas</a>
   <a class="lk" href="#duvidas">Dúvidas</a>
-  <a class="btn btn-gold" href="#simulador" data-go-sim>Receber proposta <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+  <a class="btn btn-gold" href="#simulador" data-go-sim>Blindar minha carreira <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
 </nav>
 
 <!-- HERO -->
@@ -444,9 +447,6 @@ html,body{overflow-x:clip}
       <span class="eyebrow rv"><i></i>Médicos, dentistas e clínicas</span>
       <h1 class="rv d1">Você protege seus pacientes. <span class="serif">Quem protege a sua carreira?</span></h1>
       <p class="lede rv d2">Defesa jurídica, indenização e crise de imagem num só plano. Veja em 30 segundos o quanto você está exposto.</p>
-      <div class="hero-ctas rv d3">
-        <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      </div>
             <div class="proof rv d4">
         <div><strong>28 anos</strong><span>de atuação nacional</span></div>
         <div><strong>+30 mil</strong><span>clientes atendidos</span></div>
@@ -491,7 +491,6 @@ html,body{overflow-x:clip}
     <p class="swipe-hint">Deslize para ver os 6 riscos →</p>
     <div class="crisis-sum sem rv" id="crisisSum">
       <p id="crisisTxt">Sem proteção, <span>a conta é sua.</span></p>
-      <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
       </div>
 </section>
@@ -625,7 +624,6 @@ html,body{overflow-x:clip}
     <h2 class="h2 rv d1">A nossa é <span class="serif">defender você.</span></h2>
     <p class="sub rv d2">O risco faz parte da profissão. A proteção é escolha sua.</p>
     <div class="final-ctas rv d3">
-      <a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
       <a class="btn btn-wa" href="#" data-wa>Falar no WhatsApp <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span></a>
     </div>
   </div>
@@ -642,7 +640,7 @@ html,body{overflow-x:clip}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-gold" href="#simulador" data-go-sim>Quero blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+<div class="mbar" id="mbar" hidden><a class="btn btn-gold" href="#simulador" data-go-sim>Blindar minha carreira <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
 
 <script>
 /* ============ CONFIGURAÇÃO (o time de TI só mexe aqui) ============ */
@@ -825,7 +823,7 @@ function formulario(){
     <span class="chips-lbl">Melhor horário</span>
     <div class="chips">${[['manha','Manhã'],['tarde','Tarde'],['noite','Início da noite']].map(([k,t])=>`<button type="button" data-h="${k}" class="${S.hora===k?'on':''}">${t}</button>`).join('')}</div>
     <label class="chk"><input type="checkbox" id="fOk" checked required><span>Aceito receber o contato da Anadem pelo WhatsApp sobre o meu diagnóstico, conforme a <a href="${CONFIG.privacidade}" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
-    <button class="btn btn-gold" type="submit" style="justify-content:space-between;width:100%">Quero blindar minha carreira ${I.go}</button>
+    <button class="btn btn-gold" type="submit" style="justify-content:space-between;width:100%">Blindar minha carreira ${I.go}</button>
   </form></div>`;
 }
 function waLink(){
